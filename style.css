@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.input-group{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    justify-content: center;
+}
+.input-group>input{
+    padding: 5px;
+    border-radius: 6px !important;
+    border: 2px solid gray;
+}
+.btn-group>button{
+    padding: 4px 10px;
+
+}
+.btn-group{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+}
+.form-control{
+    width: 100%;
+
+}
